@@ -1,0 +1,11 @@
+INSTALLATION
+1. Extract this ZIP.
+2. Clone or open your profile repository: https://github.com/zakaryahari/zakaryahari
+3. Copy README.md and the assets/ directory into the repository root. Merge assets/ if it already exists. Do not delete unrelated files.
+4. In a terminal in the repository, run:
+   git add README.md assets/hero.png assets/project-wavepms.png assets/project-movie.png assets/project-surf.png assets/project-weather.png assets/footer.png
+   git commit -m "Redesign GitHub developer profile"
+   git push origin main
+5. Open https://github.com/zakaryahari and refresh.
+
+The README uses six local PNGs. All content and project links remain readable without images. Project graphics are conceptual illustrations, not application screenshots. No live GitHub stats or external image services are used. Existing portfolio and project links were retained, not independently verified.

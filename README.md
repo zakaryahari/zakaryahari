@@ -1,102 +1,99 @@
-<!-- GitHub profile README • local PNG assets • no third-party image APIs -->
+<!-- ZAKARYA HARI / TERMINAL PROFILE — all graphics are local. -->
 <p align="center">
-  <img src="assets/hero.png" alt="Zakarya Hari — Full-Stack and AI Developer" width="100%" />
+  <img src="./assets/hero.gif" width="100%" alt="Zakarya Hari — Full-Stack and AI Developer. Animated terminal startup and portrait reveal." />
 </p>
 
-<h1 align="center">Hi, I'm Zakarya Hari.</h1>
-<p align="center"><b>Full-Stack Developer · AI &amp; Machine Learning · Data Engineering</b></p>
+<h1 align="center">Zakarya Hari</h1>
+<p align="center"><strong>Full-Stack &amp; AI Developer</strong> · Morocco · YouCode (UM6P)</p>
+
 <p align="center">
-  <a href="https://zakaryahari.wuaze.com"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/zakarya-hari/"><b>LinkedIn ↗</b></a> &nbsp; / &nbsp;
-  <a href="mailto:zakariahari42@gmail.com"><b>Email ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/zakaryahari?tab=repositories"><b>Repositories ↗</b></a>
+  <a href="https://zakaryahari.wuaze.com"><img src="./assets/btn-portfolio.png" width="23%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/zakarya-hari/"><img src="./assets/btn-linkedin.png" width="23%" alt="LinkedIn" /></a>
+  <a href="mailto:zakariahari42@gmail.com"><img src="./assets/btn-email.png" width="23%" alt="Email" /></a>
+  <a href="https://github.com/zakaryahari?tab=repositories"><img src="./assets/btn-github.png" width="23%" alt="GitHub repositories" /></a>
 </p>
-<p align="center">Morocco · YouCode (UM6P) · Software engineering with an AI focus</p>
 
----
+## `01 / $ cat about.md`
 
-## 01 — About me
+I build useful software at the intersection of **full-stack engineering, artificial intelligence and data**. My experience includes SaaS architecture, client websites, machine learning projects and automated data workflows.
 
-I'm a Full-Stack & AI Developer who enjoys turning real business problems into reliable, useful software. My work spans web applications, SaaS architecture, machine learning and data pipelines.
+```text
+> ENGINEERING    Web applications, REST APIs, SaaS
+> INTELLIGENCE   Machine learning, NLP, LLM engineering
+> DATA           Pipelines, analytics, automation
+> DELIVERY       Real clients, collaboration, deployment
+```
 
-- **Engineering:** building maintainable applications and integrating backend APIs.
-- **Artificial intelligence:** experimenting with machine learning, NLP, computer vision and LLM-powered systems.
-- **Data:** transforming raw information into useful features, automated pipelines and actionable insights.
-- **Delivery:** working with real clients, collaborating in teams and deploying applications.
-
-## 02 — Selected projects
+## `02 / $ ls projects/`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/project-wavepms.png" alt="WavePMS V2.0 — SaaS engineering project" width="100%" />
+      <img src="./assets/project-wavepms.png" width="100%" alt="WavePMS V2.0 — multi-tenant SaaS" />
       <h3>WavePMS V2.0</h3>
-      Multi-tenant property management system. Worked on database design and team coordination as Scrum Master.
-      <p><code>SaaS</code> <code>Multi-tenancy</code> <code>Architecture</code></p>
-      <p><sub>Professional project</sub></p>
+      Multi-tenant property management system. Database design and team coordination as Scrum Master.
+      <p><code>SaaS</code> <code>Architecture</code> <code>Scrum</code></p>
+      <sub>Professional project</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/zakaryahari/Recommandation-de-Films-bas-sur-l-IA-K-Means-"><img src="assets/project-movie.png" alt="AI movie recommendation — K-Means" width="100%" /></a>
+      <a href="https://github.com/zakaryahari/Recommandation-de-Films-bas-sur-l-IA-K-Means-"><img src="./assets/project-movie.png" width="100%" alt="AI Movie Recommendation" /></a>
       <h3>AI Movie Recommendation</h3>
-      A recommendation project exploring movie similarity using K-Means clustering.
+      Movie recommendation through similarity and K-Means clustering.
       <p><code>Python</code> <code>ML</code> <code>K-Means</code></p>
-      <a href="https://github.com/zakaryahari/Recommandation-de-Films-bas-sur-l-IA-K-Means-"><b>Explore repository ↗</b></a>
+      <a href="https://github.com/zakaryahari/Recommandation-de-Films-bas-sur-l-IA-K-Means-"><b>View source ↗</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/zakaryahari/Projet-Fil-Rouge_WeSurfSkateYogaMorocco"><img src="assets/project-surf.png" alt="WeSurfSkateYoga Morocco — full-stack web" width="100%" /></a>
+      <a href="https://github.com/zakaryahari/Projet-Fil-Rouge_WeSurfSkateYogaMorocco"><img src="./assets/project-surf.png" width="100%" alt="WeSurfSkateYoga Morocco" /></a>
       <h3>WeSurfSkateYoga Morocco</h3>
-      Full-stack web project for a surf, skate and yoga business.
-      <p><code>Full-stack</code> <code>Web development</code></p>
-      <a href="https://github.com/zakaryahari/Projet-Fil-Rouge_WeSurfSkateYogaMorocco"><b>Explore repository ↗</b></a>
+      Full-stack project for a surf, skate and yoga business.
+      <p><code>Full-stack</code> <code>Web</code></p>
+      <a href="https://github.com/zakaryahari/Projet-Fil-Rouge_WeSurfSkateYogaMorocco"><b>View source ↗</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/zakaryahari/weather-risk-data-pipeline"><img src="assets/project-weather.png" alt="Weather Risk Data Pipeline — Airflow and Docker" width="100%" /></a>
+      <a href="https://github.com/zakaryahari/weather-risk-data-pipeline"><img src="./assets/project-weather.png" width="100%" alt="Weather Risk Data Pipeline" /></a>
       <h3>Weather Risk Data Pipeline</h3>
-      Data engineering project focused on automated weather data workflows.
-      <p><code>Airflow</code> <code>Docker</code> <code>Data pipelines</code></p>
-      <a href="https://github.com/zakaryahari/weather-risk-data-pipeline"><b>Explore repository ↗</b></a>
+      Automated weather data workflows for data engineering.
+      <p><code>Airflow</code> <code>Docker</code> <code>Data</code></p>
+      <a href="https://github.com/zakaryahari/weather-risk-data-pipeline"><b>View source ↗</b></a>
     </td>
   </tr>
 </table>
 
-## 03 — Engineering toolkit
+## `03 / $ inspect stack`
 
-| Domain | Technologies |
+| System | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `PHP` · `JavaScript` · `SQL` |
-| **Backend & frontend** | `Laravel` · `Vue.js` · REST APIs |
-| **AI & Machine Learning** | `Scikit-learn` · `TensorFlow` · `OpenCV` |
-| **Data engineering & deployment** | `Airflow` · `Docker` · Data pipelines |
+| **AI & ML** | Python · Scikit-learn · TensorFlow · OpenCV |
+| **Web engineering** | PHP · Laravel · JavaScript · Vue.js · REST APIs |
+| **Data & infrastructure** | SQL · Airflow · Docker · Git · GitHub |
 | **Engineering practices** | MVC · SOLID · Jira · Scrum · Kanban |
 
-## 04 — Professional & client work
+## `04 / $ history --client-work`
 
-Client delivery at **InticSolutions**, including WordPress/CMS websites, web hosting and deployment, and work with Dolibarr CRM.
+Client delivery at **InticSolutions**: WordPress & CMS, hosting, deployment and Dolibarr CRM.
 
-| Client project | Website |
+| Client website | Link |
 | :--- | :--- |
-| WeSurfSkate Morocco | [wesurfskatemorocco.com](https://wesurfskatemorocco.com) |
-| SkateSurf Morocco | [skatesurfmorocco.com](https://www.skatesurfmorocco.com) |
-| Wave Chaser Morocco | [wavechasermorocco.com](https://wavechasermorocco.com) |
-| Tamrazen | [tamrazen.com](https://tamrazen.com) |
+| WeSurfSkate Morocco | [Visit website ↗](https://wesurfskatemorocco.com) |
+| SkateSurf Morocco | [Visit website ↗](https://www.skatesurfmorocco.com) |
+| Wave Chaser | [Visit website ↗](https://wavechasermorocco.com) |
+| Tamrazen | [Visit website ↗](https://tamrazen.com) |
 
-## 05 — Currently exploring
+## `05 / $ tail -f learning.log`
 
-| Focus | Areas of interest |
-| :--- | :--- |
-| **LLM Engineering** | RAG, retrieval, AI agents and tool integration |
-| **Computer Vision** | CNNs and image classification |
-| **Natural Language Processing** | Text representations and classification |
-| **Data Engineering** | Analytics, automation and pipelines |
+- **LLM engineering:** RAG, retrieval and AI agents.
+- **Computer vision:** CNNs and image classification.
+- **Data engineering:** automated pipelines and analytics.
+- **NLP:** text representations and classification.
 
-## 06 — GitHub & contact
-
-Explore my [repositories](https://github.com/zakaryahari?tab=repositories) and [contribution activity](https://github.com/zakaryahari). I'm interested in building practical AI-powered software and collaborating on meaningful engineering projects.
+## `06 / $ git activity`
 
 <p align="center">
-  <a href="mailto:zakariahari42@gmail.com"><b>Let's build something together ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/zakarya-hari/"><b>Connect on LinkedIn ↗</b></a>
+  <a href="https://github.com/zakaryahari"><img src="./assets/activity.png" width="100%" alt="GitHub contribution activity; updated by the profile workflow when enabled" /></a>
 </p>
-<p align="center"><img src="assets/footer.png" alt="Build with purpose — Zakarya Hari" width="100%" /></p>
+<p align="center"><a href="https://github.com/zakaryahari">View live GitHub contributions</a> · <a href="https://github.com/zakaryahari?tab=repositories">Explore repositories</a></p>
+
+<p align="center"><img src="./assets/footer.png" width="100%" alt="Great software starts with a conversation" /></p>
+<p align="center"><a href="mailto:zakariahari42@gmail.com"><b>LET'S BUILD SOMETHING USEFUL ↗</b></a></p>
